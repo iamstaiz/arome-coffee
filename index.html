@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Arôme caffee - Головна</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Russo+One&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { color: #D7CCC8; font-family: 'Russo One', sans-serif; }
+        header { display: flex; align-items: center; justify-content: space-between; height: 80px; padding-left: 30px; background-color: #3E2723; font-family: 'Inter', sans-serif; font-size: 18px; }
+        .buttonsmain { display: flex; justify-content: flex-end; list-style: none; }
+        .buttonsmain li a { color: #D7CCC8; text-decoration: none; padding-right: 20px; }
+        main { text-align: center; }
+        .cafes { color: #ffffff; background: url(https://i.ibb.co/d05KML27/Frame-11.png) center/cover no-repeat; height: 590px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        .cafe1 { font-family: 'Russo One', sans-serif; font-size: 50px; padding: 5px; }
+        .cafe2 { font-family: 'Russo One', sans-serif; font-size: 24px; padding: 20px; }
+        .cafe3 { font-family: 'Russo One', sans-serif; font-size: 18px; color: #333333; background-color: #D7CCC8; width: 233px; height: 50px; border-radius: 5px; border: none; cursor: pointer; }
+        .thisisfuillwhite { background-color: #ffffff; color: #000000; padding: 30px; }
+        .about { font-family: 'Russo One', sans-serif; font-size: 24px; }
+        .wearedevelopewrs { font-family: 'Russo One', sans-serif; font-size: 16px; margin-top: 10px; }
+        footer { background-color: #3E2723; height: 70px; display: flex; justify-content: center; align-items: center; padding: 25px; color: white; }
+    </style>
+</head>
+<body>
+<header class="aromecaffeheader">
+    <h2>Arôme caffee</h2>
+    <ul class="buttonsmain">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="booking.html">Бронювання</a></li>
+        <li><a href="vacancy.html">Робота</a></li>
+    </ul>
+</header>
+<main>
+    <div class="cafes">
+        <p class="cafe1">Відчуй смак справжньої кави</p>
+        <p class="cafe2">Затишок, натхнення та бездоганний сервіс</p>
+        <button class="cafe3" onclick="location.href='booking.html'">Забронювати столик</button>
+    </div>
+    <div class="thisisfuillwhite">
+        <p class="about">Про нас</p>
+        <p class="wearedevelopewrs">Ми створюємо не просто каву, а настрій. Завітайте до нас, щоб зупинити час.ㅤ</p>
+    </div>
+</main>
+<footer>© 2026 Arôme Coffee.</footer>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Arôme caffee - Робота</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #2c1b18; color: #333; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background-color: rgba(44, 27, 24, 0.95); color: white; }
+        .navbar ul { display: flex; list-style: none; }
+        .navbar ul li { margin-left: 30px; }
+        .navbar a { color: white; text-decoration: none; font-size: 14px; }
+        .hero { height: 80vh; background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=2047') no-repeat center center/cover; display: flex; justify-content: center; align-items: center; }
+        .booking-card { background: white; padding: 40px; border-radius: 20px; width: 100%; max-width: 450px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .booking-card h2 { font-size: 24px; text-transform: uppercase; margin-bottom: 5px; }
+        .subtitle { font-size: 12px; color: #888; margin-bottom: 25px; }
+        .input-group { text-align: left; margin-bottom: 15px; }
+        .input-group label { display: block; font-size: 12px; margin-bottom: 5px; font-weight: bold; }
+        input[type="text"], input[type="number"], input[type="date"] { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; background: #f9f9f9; }
+        .stepper { display: flex; border: 1px solid #ddd; border-radius: 5px; overflow: hidden; }
+        .stepper button { width: 40px; background: #eee; border: none; cursor: pointer; font-size: 18px; }
+        .stepper input { flex: 1; text-align: center; border: none; padding: 10px; }
+        .checkbox-group { display: flex; align-items: center; gap: 10px; font-size: 11px; margin: 20px 0; text-align: left; }
+        .submit-btn { width: 100%; padding: 12px; background-color: #c4a484; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        .footer { text-align: center; color: white; padding: 20px; font-size: 12px; background-color: #3E2723; }
+    </style>
+</head>
+<body>
+<header class="navbar">
+    <div class="logo">Arôme caffee</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="booking.html">Бронювання</a></li>
+            <li><a href="vacancy.html">Робота</a></li>
+        </ul>
+    </nav>
+</header>
+<main class="hero">
+    <div class="booking-card">
+        <h2>Найм на роботу</h2>
+        <p class="subtitle">Приєднуйтесь до нашої команди бариста та офіціантів</p>
+        <form>
+            <div class="input-group">
+                <label>Ваше повне ім'я</label>
+                <input type="text" placeholder="Прізвище та ім'я">
+            </div>
+            <div class="input-group">
+                <label>Бажана дата співбесіди</label>
+                <input type="date">
+            </div>
+            <div class="input-group">
+                <label>Ваш досвід (років)</label>
+                <div class="stepper">
+                    <button type="button">−</button>
+                    <input type="number" value="0" min="0">
+                    <button type="button">+</button>
+                </div>
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms">
+                <label for="terms">Я згоден з обробкою моїх персональних даних</label>
+            </div>
+            <button type="submit" class="submit-btn">Відправити заявку</button>
+        </form>
+    </div>
+</main>
+<footer class="footer">© 2026 Arôme Coffee.</footer>
+</body>
+</html>

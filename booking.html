@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arôme Coffee - Бронювання</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+            url('https://misto.cafe/_next/image?url=https%3A%2F%2Fmisto.cafe%2Fstatic%2Fuploads%2FBEZ_06674_HDR_2_a79da76d95.jpg&w=3840&q=75');
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #3E2723;
+            color: white;
+        }
+
+        .logo { font-size: 24px; font-weight: 300; }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        .burger-menu { display: none; font-size: 24px; }
+
+        .main-content {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .booking-card {
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            width: 700px;
+            max-width: 1000px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        }
+
+        h1 { font-size: 28px; margin-bottom: 10px; color: #000; }
+        .subtitle { font-size: 13px; color: #777; margin-bottom: 30px; }
+
+        .form-group { text-align: left; margin-bottom: 20px; }
+        .form-row { display: flex; gap: 15px; }
+        .form-row .form-group { flex: 1; }
+
+        label { display: block; font-size: 12px; margin-bottom: 8px; color: #444; }
+
+        input[type="text"], input[type="date"], input[type="time"] {
+            width: 220px;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: #fdfdfd;
+        }
+
+        .counter {
+            display: flex;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            width: fit-content;
+        }
+
+        .counter button {
+            width: 50px;
+            border: none;
+            background: #f0f0f0;
+            cursor: pointer;
+            font-size: 20px;
+        }
+
+        .counter input {
+            width: 500px;
+            border: none;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 11px;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .submit-btn {
+            width: 400px;
+            padding: 15px;
+            background: #c3a691;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover { background: #b0917a; }
+
+        footer {
+            text-align: center;
+            background-color: #3E2723;
+            padding: 20px;
+            font-size: 12px;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .nav { display: none; }
+            .burger-menu { display: block; }
+            .header { padding: 15px 20px; }
+            .booking-card { padding: 30px 20px; width: 95%; }
+            .form-row { flex-direction: column; gap: 0; }
+            input[type="text"], input[type="date"], input[type="time"] { width: 100%; }
+            .submit-btn { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+<header class="header">
+    <div class="logo">Arôme coffee</div>
+    <nav class="nav">
+        <a href="index.html">Головна</a>
+        <a href="#">Меню</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="booking.html">Бронювання</a>
+        <a href="vacancy.html">Робота</a>
+    </nav>
+    <div class="burger-menu"><i class="fas fa-bars"></i></div>
+</header>
+
+<main class="main-content">
+    <div class="booking-card">
+        <h1>Забронювати столик</h1>
+        <p class="subtitle">Зарезервуйте затишний час у нашій кав'ярні вже зараз!</p>
+
+        <form class="booking-form">
+            <div class="form-group">
+                <label>Ваше повне ім'я</label>
+                <input type="text" placeholder="Введіть ім'я">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Дата бронювання</label>
+                    <input type="date">
+                </div>
+                <div class="form-group">
+                    <label>Бажаний час</label>
+                    <input type="time">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Кількість гостей</label>
+                <div class="counter">
+                    <button type="button" class="minus">-</button>
+                    <input type="number" value="2" min="1">
+                    <button type="button" class="plus">+</button>
+                </div>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms">
+                <label for="terms">Я згоден з правилами та умовами бронювання</label>
+            </div>
+
+            <button type="submit" class="submit-btn">Підтвердити бронювання</button>
+        </form>
+    </div>
+</main>
+
+<footer class="footer">
+    © 2026 Arôme Coffee.
+</footer>
+</body>
+</html>
